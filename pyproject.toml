@@ -1,0 +1,19 @@
+[project]
+name = "python-cas-howto"
+version = "0.1.0"
+requires-python = ">=3.12"
+authors = [
+    { name = "Janus", email = "janus@insignificancegalore.net"},
+]
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30.1",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.5",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "seaborn>=0.13.2",
+    "sympy>=1.14.0",
+]
