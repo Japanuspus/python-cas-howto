@@ -26,7 +26,7 @@ Personally, I typically create a folder called `~/code` on Linux or Macos or `C:
 
 Once you have decided on a location, there are many ways to download the files from github, as documented on [this](https://docs.github.com/en/get-started/start-your-journey/downloading-files-from-github) page.
 
-If you are not interested in learning the details of git, the simplest is to download them as a zip-file from [here](https://github.com/Japanuspus/python-cas-howto/archive/refs/heads/main.zip), and then moving the unzipped files to the right place.
+If you are not interested in learning the details of git, the simplest is to download them as a zip-file from [here](https://github.com/Japanuspus/python-cas-howto/archive/refs/heads/master.zip), and then moving the unzipped files to the right place.
 
 ## How to run the system
 
