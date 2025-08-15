@@ -1,4 +1,4 @@
-# python CAS howto
+# Python CAS howto
 
 This project shows how to use the python ecosystem as a computer algebra system (CAS) in the least painful way as of 2025.
 Target audience is anyone who need a CAS as a tool and who may be interested in learning python but are not yet experts in either the available components in the python ecosystem, or in the intricacies of python package management.
@@ -57,18 +57,38 @@ After this you can close the browser window.
 
 ## What parts are this project made of - and why
 
-- python
-- sympy (sage math)
-- jupyter (vscode)
-- uv (conda, poetry, pip/setuptools)
+Although I call this project a "Python CAS", there are many layers and python is only one of them.
+I will outline all the components here, but a detailed discussion of the inner parts will happen in the intro notebook instead of here.
 
+### SymPy: A python package for symbolic math
 
+[SymPy](https://docs.sympy.org/latest/index.html) is the part that knows about symbols, calculus, algebra, etc.
+The main alternative would be [SageMath](https://www.sagemath.org/), which is aimed squarely at being a CAS. Sage and SymPy share many components, and with some hacking you can access all the sagemath functionality from standard python.
+I use sympy over sage here because my experience have been that maintaining the separate sage installation always causes issues for me. Your experience may differ.
 
-## Where to go from here
+### Jupyter 
 
-### VS Code integration
+[Jupyter Lab](https://jupyterlab.readthedocs.io/en/latest/) is a notebook interface to python. To see what that means study the intro notebook
+Some people hate notebooks.
+Besides jupyter, you can also work with notebooks from [VS Code](https://code.visualstudio.com/docs/datascience/jupyter-notebooks), a much used programming editor.
 
-### Jupyter outside projects
+### uv
+
+`uv` from [astral](https://docs.astral.sh/uv/) is a package manager for python.
+
+Package managers solve the problem of keeping track of which combination of core python and packages you want to use for a given project.
+Over the years, there have been many different ways of doing this in the python community, and currently you will see many people using
+- pip/setuptools
+- poetry
+- conda
+- virtualenv
+
+Historically, python was intended to work with a single system-wide installation, but this setup did not allow separate installs with incompatible sets of packages.
+As a solution to this, various approaches were tried to manage "virtual environments" or "venvs". 
+A "venv" is simply a folder hierarchy with all the components of a python system and supporting tools. Once you have run jupyter in this project, you will see the venv stored in a (hidden) `.venv` folder that you can explore.
+
+The reason I have chosen to use `uv` here is that in addition to handling the building of venvs extremely well, it has also added a set of features for working with python for standalone tools.
+This has completely changed the possibilities for using python tools with complex dependencies, such as jupyter in our case.
 
 
 

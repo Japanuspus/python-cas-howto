@@ -1,0 +1,10 @@
+
+- Using jupyter notebooks in VS Code without devcontainer
+- Devcontainer
+  - github codespaces
+  - LaTeX/Pandoc for pdf export
+- jupyter outside project folders: uv tool installation
+- jupyter console as generic tools
+- sage math integration, https://gist.github.com/Japanuspus/70a44dbd1356e5d05b760b2e6119a254
+- general note on `uv`
+
