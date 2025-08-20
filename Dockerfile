@@ -35,7 +35,13 @@ ARG USER=app
 ARG UID=1000
 ARG GID=1000
 
-RUN apk add --no-cache ca-certificates python3~=3.12 \
+RUN apk add --no-cache \
+  ca-certificates \
+  python3~=3.12 \
+  pandoc \
+  texlive-full \
+  ghostscript \
+  font-noto font-noto-cjk \
  && addgroup -g ${GID} -S ${USER} \
  && adduser  -S -D -u ${UID} -G ${USER} ${USER}
 
